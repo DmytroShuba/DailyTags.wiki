@@ -1,4 +1,3 @@
-# Supported features
 DailyTags cannot render custom UI elements such as images, tables, etc. yet. It only processes text content for now.
 Here's a list of supported Markdown tags. Please, pay close attention to tags missing implementation yet.
 
